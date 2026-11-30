@@ -5,33 +5,40 @@
 # Pau Iranzo <paugnu@gmail.com>, 2012.
 # Jordi Serratosa <jordis@softcatala.cat>, 2012.
 # Josep Sànchez <papapep@gmx.com>, 2013.
-#
+# Xavi Ivars <xavi.ivars@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: gnome-contacts master\n"
-"Report-Msgid-Bugs-To: https://bugzilla.gnome.org/enter_bug.cgi?product=gnome-"
-"contacts&keywords=I18N+L10N&component=general\n"
-"POT-Creation-Date: 2017-09-11 08:34+0000\n"
-"PO-Revision-Date: 2017-01-25 00:43+0200\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-contacts/issues\n"
+"POT-Creation-Date: 2026-09-13 08:44+0000\n"
+"PO-Revision-Date: 2026-11-30 16:29+0000\n"
 "Last-Translator: Xavi Ivars <xavi.ivars@gmail.com>\n"
 "Language-Team: Catalan <tradgnome@softcatala.org>\n"
-"Language: ca-valencia\n"
+"Language: ca@valencia\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bits\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Minairó 1.16.0\n"
 
-#: data/org.gnome.Contacts.appdata.xml.in:6
-#: data/org.gnome.Contacts.desktop.in:3 data/ui/contacts-window.ui:10
+#: data/org.gnome.Contacts.desktop.in.in:2
+#: data/org.gnome.Contacts.metainfo.xml.in.in:6
+#: data/ui/contacts-main-window.blp:135 src/contacts-app.vala:249
+#: src/contacts-main-window.vala:183 src/contacts-main-window.vala:206
 msgid "Contacts"
 msgstr "Contactes"
 
-#: data/org.gnome.Contacts.appdata.xml.in:7
-#: data/org.gnome.Contacts.desktop.in:4
-msgid "A contacts manager for GNOME"
-msgstr "Un gestor de contactes per al GNOME"
+#: data/org.gnome.Contacts.desktop.in.in:3
+#: data/org.gnome.Contacts.metainfo.xml.in.in:7
+msgid "Manage your contacts"
+msgstr "Gestiona els contactes"
 
-#: data/org.gnome.Contacts.appdata.xml.in:9
+#. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
+#: data/org.gnome.Contacts.desktop.in.in:5
+msgid "friends;address book;"
+msgstr "amics;llibreta d'adreces;"
+
+#: data/org.gnome.Contacts.metainfo.xml.in.in:9
 msgid ""
 "Contacts keeps and organize your contacts information. You can create, edit, "
 "delete and link together pieces of information about your contacts. Contacts "
@@ -39,11 +46,11 @@ msgid ""
 "for managing your contacts."
 msgstr ""
 "El Contactes manté i organitza la informació dels vostres contactes. Podeu "
-"crear, editar, suprimir i enllaçar informació sobre els vostres contactes. "
-"El Contactes afig els detalls des de tots els orígens de manera que des "
-"d'un lloc centralitzat es poden gestionar els vostres contactes."
+"crear, editar, suprimir i enllaçar informació sobre els contactes. El "
+"Contactes afig els detalls des de tots els orígens de manera que des d'un "
+"lloc centralitzat es poden gestionar els contactes."
 
-#: data/org.gnome.Contacts.appdata.xml.in:15
+#: data/org.gnome.Contacts.metainfo.xml.in.in:15
 msgid ""
 "Contacts will also integrate with online address books and automatically "
 "link contacts from different online sources."
@@ -51,672 +58,952 @@ msgstr ""
 "El Contactes també s'integra amb llibretes d'adreces en línia i enllaçarà "
 "automàticament els contactes des de diferents orígens en línia."
 
-#. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/org.gnome.Contacts.desktop.in:6
-msgid "friends;address book;"
-msgstr "amics;llibreta d'adreces;"
+#: data/org.gnome.Contacts.metainfo.xml.in.in:22
+msgid "Contacts with no contacts"
+msgstr "Contactes sense cap contacte"
 
-#. Translators: Do NOT translate or transliterate this text (this is an icon file name)!
-#: data/org.gnome.Contacts.desktop.in:8
-msgid "gnome-contacts"
-msgstr "gnome-contacts"
+# Caldrà vore el context per veure si aquesta traducció és correcta
+#: data/org.gnome.Contacts.metainfo.xml.in.in:26
+msgid "Contacts filled with contacts"
+msgstr "Contactes que tenen contactes definits"
 
-#: data/ui/app-menu.ui:6
-msgid "_Change Address Book…"
-msgstr "_Canvia la llibreta d'adreces…"
+#: data/org.gnome.Contacts.metainfo.xml.in.in:30
+msgid "Contacts in selection mode"
+msgstr "Contactes en mode de selecció"
 
-#: data/ui/app-menu.ui:12
+#: data/org.gnome.Contacts.metainfo.xml.in.in:34
+msgid "Contacts setup view"
+msgstr "Vista de configuració del Contactes"
+
+#: data/org.gnome.Contacts.metainfo.xml.in.in:38
+msgid "Contacts edit view"
+msgstr "Vista d'edició del Contactes"
+
+#. developer_name tag deprecated with Appstream 1.0
+#: data/org.gnome.Contacts.metainfo.xml.in.in:1257
+#: data/org.gnome.Contacts.metainfo.xml.in.in:1260 src/contacts-app.vala:141
+msgid "The GNOME Project"
+msgstr "El projecte GNOME"
+
+#: data/ui/contacts-avatar-selector.blp:8
+msgid "Select a new avatar"
+msgstr "Seleccioneu un avatar nou"
+
+#: data/ui/contacts-avatar-selector.blp:18
+#: data/ui/contacts-birthday-editor.blp:17 data/ui/contacts-crop-dialog.blp:19
+#: data/ui/contacts-import-dialog.blp:18 data/ui/contacts-main-window.blp:166
+#: data/ui/contacts-main-window.blp:279 src/contacts-app.vala:233
+#: src/contacts-main-window.vala:461 src/contacts-main-window.vala:564
+msgid "_Cancel"
+msgstr "_Cancel·la"
+
+#: data/ui/contacts-avatar-selector.blp:27 data/ui/contacts-crop-dialog.blp:28
+#: data/ui/contacts-main-window.blp:309 data/ui/contacts-setup-window.blp:27
+#: src/contacts-main-window.vala:215
+msgid "_Done"
+msgstr "_Fet"
+
+#: data/ui/contacts-avatar-selector.blp:72
+msgid "_Take a Picture…"
+msgstr "Fes una fo_tografia…"
+
+#: data/ui/contacts-avatar-selector.blp:80
+msgid "_Select a File…"
+msgstr "_Selecciona un fitxer…"
+
+#: data/ui/contacts-birthday-editor.blp:6
+msgid "Set Birthday"
+msgstr "Estableix aniversari"
+
+#: data/ui/contacts-birthday-editor.blp:26
+msgid "_Set"
+msgstr "_Estableix"
+
+#: data/ui/contacts-birthday-editor.blp:40
+msgid "Day"
+msgstr "Dia"
+
+#: data/ui/contacts-birthday-editor.blp:52
+msgid "Month"
+msgstr "Mes"
+
+#: data/ui/contacts-birthday-editor.blp:57
+msgid "Year"
+msgstr "Any"
+
+#: data/ui/contacts-birthday-editor.blp:71
+msgid "Remove Birthday"
+msgstr "Suprimeix l'aniversari"
+
+#. clearing right_header
+#: data/ui/contacts-contact-pane.blp:15 data/ui/contacts-main-window.blp:269
+#: src/contacts-main-window.vala:355 src/contacts-main-window.vala:386
+#: src/contacts-main-window.vala:499
+msgid "Select a Contact"
+msgstr "Seleccioneu un contacte"
+
+#: data/ui/contacts-crop-dialog.blp:8
+msgid "Take a Picture"
+msgstr "Fes una fotografia"
+
+#: data/ui/contacts-editable-avatar.blp:19
+msgid "Change Avatar"
+msgstr "Canvia l'avatar"
+
+#: data/ui/contacts-editable-avatar.blp:39
+msgid "Remove Avatar"
+msgstr "Suprimeix l'avatar"
+
+#: data/ui/contacts-import-dialog.blp:8
+msgid "Import Contacts"
+msgstr "Importa contactes"
+
+#: data/ui/contacts-import-dialog.blp:25
+msgid "_Import"
+msgstr "_Importa"
+
+#: data/ui/contacts-link-suggestion-grid.blp:52
+msgid "Link Contacts"
+msgstr "Enllaça els contactes"
+
+#: data/ui/contacts-main-window.blp:7
+msgid "List Contacts By:"
+msgstr "Llista els contactes per:"
+
+#: data/ui/contacts-main-window.blp:10
+msgid "_First Name"
+msgstr "_Nom"
+
+#: data/ui/contacts-main-window.blp:16
+msgid "_Surname"
+msgstr "_Cognom"
+
+#: data/ui/contacts-main-window.blp:24
+msgid "_Import From File…"
+msgstr "_Importa des d'un fitxer…"
+
+#: data/ui/contacts-main-window.blp:29
+msgid "_Export All Contacts…"
+msgstr "_Exporta tots els contactes…"
+
+#: data/ui/contacts-main-window.blp:36
+msgid "_Preferences"
+msgstr "_Preferències"
+
+#: data/ui/contacts-main-window.blp:41
+msgid "_Keyboard Shortcuts"
+msgstr "_Dreceres de teclat"
+
+#: data/ui/contacts-main-window.blp:46
 msgid "_Help"
-msgstr "_Ajuda"
+msgstr "A_juda"
 
-#: data/ui/app-menu.ui:16
-msgid "_About"
-msgstr "_Quant a"
+#: data/ui/contacts-main-window.blp:51
+msgid "_About Contacts"
+msgstr "Quant _al Contactes"
 
-#: data/ui/app-menu.ui:20
+#: data/ui/contacts-main-window.blp:60
+msgid "Mark as Favorite"
+msgstr "Marca com a preferit"
+
+#: data/ui/contacts-main-window.blp:66
+msgid "Unmark as Favorite"
+msgstr "Desmarca com a preferit"
+
+#: data/ui/contacts-main-window.blp:72
+msgid "Share as QR Code"
+msgstr "Comparteix com a codi QR"
+
+#: data/ui/contacts-main-window.blp:77
+msgid "Export"
+msgstr "Exporta"
+
+#: data/ui/contacts-main-window.blp:84
+msgid "Delete Contact"
+msgstr "Suprimeix el contacte"
+
+#: data/ui/contacts-main-window.blp:143
+msgid "Add New Contact"
+msgstr "Afig un contacte nou"
+
+#: data/ui/contacts-main-window.blp:152
+msgid "Main Menu"
+msgstr "Menú principal"
+
+#: data/ui/contacts-main-window.blp:159
+msgid "Select Contacts"
+msgstr "Selecciona contactes"
+
+#: data/ui/contacts-main-window.blp:168
+msgid "Cancel Selection"
+msgstr "Cancel·la la selecció"
+
+#: data/ui/contacts-main-window.blp:181
+msgid "Search contacts"
+msgstr "Cerca contactes"
+
+#. Translators: Export refers to the verb
+#: data/ui/contacts-main-window.blp:227 src/contacts-main-window.vala:626
+msgid "_Export"
+msgstr "_Exporta"
+
+#: data/ui/contacts-main-window.blp:229
+msgid "Export Selected Contacts"
+msgstr "Exporta els contactes seleccionats"
+
+#. Translators: Link refers to the verb, from linking contacts together
+#: data/ui/contacts-main-window.blp:238
+msgid "_Link"
+msgstr "En_llaç"
+
+#: data/ui/contacts-main-window.blp:240
+msgid "Link Selected Contacts Together"
+msgstr "Enllaça els contactes seleccionats junts"
+
+#: data/ui/contacts-main-window.blp:253
+msgid "_Delete"
+msgstr "_Suprimeix"
+
+#: data/ui/contacts-main-window.blp:294
+msgid "Edit Contact"
+msgstr "Edita el contacte"
+
+#: data/ui/contacts-main-window.blp:300
+msgid "Contact Menu"
+msgstr "Menú dels contactes"
+
+#: data/ui/contacts-preferences-window.blp:7
+msgid "Address Books"
+msgstr "Llibreta d'adreces"
+
+#: data/ui/contacts-qr-code-dialog.blp:8
+msgid "Share Contact"
+msgstr "Comparteix un contacte"
+
+#: data/ui/contacts-qr-code-dialog.blp:30
+msgid "QR Code"
+msgstr "Codi QR"
+
+#: data/ui/contacts-qr-code-dialog.blp:39
+msgid "Scan to Save"
+msgstr "Escaneja per a guardar"
+
+#: data/ui/contacts-setup-window.blp:9
+msgid "Contacts Setup"
+msgstr "Configuració del Contactes"
+
+#: data/ui/contacts-setup-window.blp:17
 msgid "_Quit"
 msgstr "I_x"
 
-#: data/ui/contacts-accounts-list.ui:34
-msgid "Online Accounts"
-msgstr "Comptes en línia"
+#: data/ui/contacts-setup-window.blp:19
+msgid "Cancel Setup And Quit"
+msgstr "Cancel·la la configuració i ix"
 
-#: data/ui/contacts-avatar-dialog.ui:6
-msgid "Select Picture"
-msgstr "Seleccioneu una imatge"
+#. Translators: "Complete" is a verb here: a user finishes the setup by clicking this button
+#: data/ui/contacts-setup-window.blp:29
+msgid "Complete setup"
+msgstr "Completa la configuració"
 
-#: data/ui/contacts-avatar-dialog.ui:33 src/contacts-window.vala:335
-msgid "New Contact"
-msgstr "Contacte nou"
+#: data/ui/contacts-setup-window.blp:40
+msgid "Welcome"
+msgstr "Vos donem la benvinguda"
 
-#: data/ui/contacts-avatar-dialog.ui:279 src/contacts-window.vala:218
-#: src/contacts-window.vala:244
-msgid "Select"
-msgstr "Selecciona"
-
-#: data/ui/contacts-avatar-dialog.ui:285 data/ui/contacts-window.ui:222
-#: data/ui/contacts-window.ui:280 src/contacts-app.vala:67
-msgid "Cancel"
-msgstr "Cancel·la"
-
-#: data/ui/contacts-contact-editor.ui:8
-msgid "Home email"
-msgstr "Correu electrònic personal"
-
-#: data/ui/contacts-contact-editor.ui:12
-msgid "Work email"
-msgstr "Correu electrònic de la faena"
-
-#: data/ui/contacts-contact-editor.ui:16
-msgid "Mobile phone"
-msgstr "Mòbil"
-
-#: data/ui/contacts-contact-editor.ui:20
-msgid "Home phone"
-msgstr "Telèfon fix"
-
-#: data/ui/contacts-contact-editor.ui:24
-msgid "Work phone"
-msgstr "Telèfon de la faena"
-
-#: data/ui/contacts-contact-editor.ui:28 src/contacts-contact-editor.vala:574
-#: src/contacts-contact-editor.vala:581 src/contacts-contact-sheet.vala:196
-msgid "Website"
-msgstr "Pàgina web"
-
-#: data/ui/contacts-contact-editor.ui:32 src/contacts-contact-editor.vala:600
-#: src/contacts-contact-editor.vala:607 src/contacts-contact-sheet.vala:202
-msgid "Nickname"
-msgstr "Àlies"
-
-#: data/ui/contacts-contact-editor.ui:36 src/contacts-contact-editor.vala:633
-#: src/contacts-contact-editor.vala:640 src/contacts-contact-sheet.vala:209
-msgid "Birthday"
-msgstr "Aniversari"
-
-#: data/ui/contacts-contact-editor.ui:40
-msgid "Home address"
-msgstr "Adreça de casa"
-
-#: data/ui/contacts-contact-editor.ui:44
-msgid "Work address"
-msgstr "Adreça de la faena"
-
-#: data/ui/contacts-contact-editor.ui:48
-msgid "Notes"
-msgstr "Notes"
-
-#: data/ui/contacts-contact-editor.ui:82
-msgid "New Detail"
-msgstr "Més dades"
-
-#: data/ui/contacts-contact-editor.ui:100
-#: src/contacts-linked-accounts-dialog.vala:40
-msgid "Linked Accounts"
-msgstr "Comptes enllaçats"
-
-#: data/ui/contacts-contact-editor.ui:106
-msgid "Remove Contact"
-msgstr "Suprimeix el contacte"
-
-#: data/ui/contacts-contact-pane.ui:29
-msgid "Select a contact"
-msgstr "Seleccioneu un contacte"
-
-#: data/ui/contacts-list-pane.ui:33
-msgid "Type to search"
-msgstr "Teclegeu per començar la busca"
-
-#. Link refers to the verb, from linking contacts together
-#: data/ui/contacts-list-pane.ui:80
-msgid "Link"
-msgstr "Enllaç"
-
-#: data/ui/contacts-list-pane.ui:93
-msgid "Remove"
-msgstr "Suprimeix"
-
-#: data/ui/contacts-window.ui:73
-msgid "Loading"
-msgstr "S'està carregant"
-
-#: data/ui/contacts-window.ui:112
+#: data/ui/contacts-setup-window.blp:41
 msgid ""
-"New contacts will be added to the selected address book. You are able to "
-"view and edit contacts from other address books."
+"Please select your main address book: this is where new contacts will be "
+"added. If you keep your contacts in an online account, you can add them "
+"using the online accounts settings."
 msgstr ""
-"Els contactes nous s'afegiran a la llibreta d'adreces seleccionada.\n"
-"Podeu veure i editar els contactes d'altres llibretes d'adreces."
+"Seleccioneu la vostra llibreta d'adreces principal: en aquesta llibreta és "
+"on s'afegiran els contactes nous. Si teniu un compte en línia on manteniu "
+"els contactes, podeu afegir-los des dels paràmetres dels comptes en línia."
 
-#: data/ui/contacts-window.ui:144 src/contacts-window.vala:253
-msgid "All Contacts"
-msgstr "Tots els contactes"
+#: data/ui/contacts-shortcuts-dialog.blp:7
+msgctxt "shortcut window"
+msgid "Overview"
+msgstr "Vista general"
 
-#: data/ui/contacts-window.ui:159
-msgid "Add contact"
-msgstr "Afig un contacte"
+#: data/ui/contacts-shortcuts-dialog.blp:11
+msgctxt "shortcut window"
+msgid "Help"
+msgstr "Ajuda"
 
-#: data/ui/contacts-window.ui:187
-msgid "Selection mode"
-msgstr "Mode selecció"
+#: data/ui/contacts-shortcuts-dialog.blp:16
+msgctxt "shortcut window"
+msgid "Open menu"
+msgstr "Obri el menú"
 
-#: data/ui/contacts-window.ui:238
-msgid "Edit"
-msgstr "Edita"
+#: data/ui/contacts-shortcuts-dialog.blp:21
+msgctxt "shortcut window"
+msgid "Show preferences"
+msgstr "Mostra les preferències"
 
-#: data/ui/contacts-window.ui:254 data/ui/contacts-window.ui:300
-#: src/contacts-window.vala:285
-msgid "Done"
-msgstr "Fet"
+#: data/ui/contacts-shortcuts-dialog.blp:26
+msgctxt "shortcut window"
+msgid "Create a new contact"
+msgstr "Creeu un contacte nou"
 
-#: data/ui/contacts-window.ui:271
-msgid "Select Address Book"
-msgstr "Seleccioneu la llibreta d'adreces"
+#: data/ui/contacts-shortcuts-dialog.blp:31
+msgctxt "shortcut window"
+msgid "Search contacts"
+msgstr "Cerca els contactes"
 
-#: data/ui/contacts-window.ui:283
-msgid "Cancel setup"
-msgstr "Cancel·la la configuració"
+#: data/ui/contacts-shortcuts-dialog.blp:36
+msgctxt "shortcut window"
+msgid "Shortcut list"
+msgstr "Llista de dreceres"
 
-#: data/ui/contacts-window.ui:303
-msgid "Setup complete"
-msgstr "S'ha finalitzat la configuració"
+#: data/ui/contacts-shortcuts-dialog.blp:41
+msgctxt "shortcut window"
+msgid "Quit"
+msgstr "Ix"
 
-#: src/contacts-accounts-list.vala:144 src/contacts-esd-setup.c:241
-msgid "Local Address Book"
-msgstr "Llibreta d'adreces local"
+#: data/ui/contacts-shortcuts-dialog.blp:46
+msgctxt "shortcut window"
+msgid "Editing or creating a contact"
+msgstr "Edita o crea un contacte"
 
-#: src/contacts-address-map.vala:80
-msgid "Install GNOME Maps to open location."
-msgstr "Instal·la Mapes del GNOME per obrir la ubicació."
+#: data/ui/contacts-shortcuts-dialog.blp:50
+msgctxt "shortcut window"
+msgid "Save current changes to contact"
+msgstr "Guarda els canvis actuals al contacte"
 
-#: src/contacts-app.vala:51
+#: data/ui/contacts-shortcuts-dialog.blp:55
+msgctxt "shortcut window"
+msgid "Cancel current changes for contact"
+msgstr "Cancel·la els canvis actuals per al contacte"
+
+#: src/contacts-app.vala:35
+msgid "Show contact with this email address"
+msgstr "Mostra el contacte amb aquesta adreça electrònica"
+
+#: src/contacts-app.vala:36
+msgid "Show contact with this individual id"
+msgstr "Mostra el contacte amb aquest identificador individual"
+
+#: src/contacts-app.vala:37
+msgid "Show contacts with the given filter"
+msgstr "Mostra els contactes amb els filtres donats"
+
+#: src/contacts-app.vala:38
+msgid "Show the current version of Contacts"
+msgstr "Mostra la versió actual del Contactes"
+
+#: src/contacts-app.vala:103 src/contacts-app.vala:164
+msgid "Contact not found"
+msgstr "No s'ha trobat el contacte"
+
+#: src/contacts-app.vala:104
 #, c-format
 msgid "No contact with id %s found"
 msgstr "No s'ha trobat cap contacte amb l'identificador %s"
 
-#: src/contacts-app.vala:52 src/contacts-app.vala:153
-msgid "Contact not found"
-msgstr "No s'ha trobat el contacte"
+#: src/contacts-app.vala:105 src/contacts-app.vala:166
+#: src/contacts-avatar-selector.vala:248
+msgid "_Close"
+msgstr "_Tanca"
 
-#: src/contacts-app.vala:61
-msgid "Change Address Book"
-msgstr "Canvia la llibreta d'adreces"
-
-#: src/contacts-app.vala:66
-msgid "Change"
-msgstr "Canvia"
-
-#: src/contacts-app.vala:76
-msgid ""
-"New contacts will be added to the selected address book.\n"
-"You are able to view and edit contacts from other address books."
-msgstr ""
-"Els contactes nous s'afegiran a la llibreta d'adreces seleccionada.\n"
-"Podeu veure i editar els contactes d'altres llibretes d'adreces."
-
-#: src/contacts-app.vala:132
+#: src/contacts-app.vala:147
 msgid "translator-credits"
 msgstr ""
 "Gil Forcada <gilforcada@guifi.net>\n"
-"Pau Iranzo <paugnu@gmail.com>"
+"Pau Iranzo <paugnu@gmail.com>\n"
+"Jordi Mas i Hernàndez <jmas@softcatala.org>\n"
+"Victor Dargallo <victordargallo@disroot.org>\n"
+"Xavi Ivars <xavi.ivars@gmail.com>"
 
-# Deixem el nom tal qual?
-#: src/contacts-app.vala:133
-msgid "GNOME Contacts"
-msgstr "Contactes del GNOME"
+#: src/contacts-app.vala:148
+msgid ""
+"© 2011 Red Hat, Inc.\n"
+"© 2011-2020 The Contacts Developers"
+msgstr ""
+"© 2011 Red Hat, Inc.\n"
+"© 2011-2020 L'equip de desenvolupament del Contactes"
 
-#: src/contacts-app.vala:134
-msgid "About GNOME Contacts"
-msgstr "Quant al Contactes del GNOME"
-
-#: src/contacts-app.vala:135
-msgid "Contact Management Application"
-msgstr "Aplicació de gestió de contactes"
-
-#: src/contacts-app.vala:152
+#: src/contacts-app.vala:165
 #, c-format
 msgid "No contact with email address %s found"
 msgstr "No s'ha trobat cap contacte amb l'adreça electrònica %s"
 
-#: src/contacts-app.vala:292
-msgid "Show contact with this individual id"
-msgstr "Mostra el contacte amb este identificador individual"
+#: src/contacts-app.vala:227
+msgid "Primary address book not found"
+msgstr "No s'ha trobat la llibreta d'adreces principal"
 
-#: src/contacts-app.vala:294
-msgid "Show contact with this email address"
-msgstr "Mostra el contacte amb esta adreça electrònica"
+#: src/contacts-app.vala:229
+msgid ""
+"Contacts can't find the configured primary address book. You might "
+"experience issues creating or editing contacts"
+msgstr ""
+"Contactes no pot trobar la llibreta d'adreces principal configurada. Podeu "
+"experimentar problemes en crear o editar contactes"
 
-#: src/contacts-app.vala:303
-msgid "— contact management"
-msgstr "— gestor de contactes"
+#: src/contacts-app.vala:230
+msgid "Go To _Preferences"
+msgstr "_Ves a les preferències"
 
-#: src/contacts-avatar-dialog.vala:301
+#: src/contacts-app.vala:334
+msgid "Select contact file"
+msgstr "Seleccioneu un fitxer de contactes"
+
+#: src/contacts-app.vala:335
+msgid "Import"
+msgstr "Importa"
+
+#: src/contacts-app.vala:341
+msgid "vCard files"
+msgstr "Fitxers vCard"
+
+#: src/contacts-avatar-selector.vala:117
+msgid "No Camera Detected"
+msgstr "No s'ha detectat cap càmera"
+
+#: src/contacts-avatar-selector.vala:190
 msgid "Browse for more pictures"
 msgstr "Navega per més imatges"
 
-#: src/contacts-avatar-dialog.vala:304
-msgid "_Cancel"
-msgstr "_Cancel·la"
-
-#: src/contacts-avatar-dialog.vala:305
+#: src/contacts-avatar-selector.vala:191
 msgid "_Open"
 msgstr "_Obri"
 
-#: src/contacts-contact-editor.vala:28
-msgid "Street"
-msgstr "Carrer"
+#: src/contacts-avatar-selector.vala:196
+msgid "Image File"
+msgstr "Fitxer d'imatge"
 
-#: src/contacts-contact-editor.vala:28
-msgid "Extension"
-msgstr "Extensió"
+#: src/contacts-avatar-selector.vala:247
+msgid "Failed to set avatar."
+msgstr "S'ha produït un error en establir l'avatar."
 
-#: src/contacts-contact-editor.vala:28
-msgid "City"
-msgstr "Ciutat"
+#: src/contacts-contact-editor.vala:190
+msgid "_Show More"
+msgstr "Mo_stra'n més"
 
-#: src/contacts-contact-editor.vala:28
-msgid "State/Province"
-msgstr "Estat/província"
-
-#: src/contacts-contact-editor.vala:28
-msgid "Zip/Postal Code"
-msgstr "Codi postal"
-
-#: src/contacts-contact-editor.vala:28
-msgid "PO box"
-msgstr "Apartat de correus"
-
-#: src/contacts-contact-editor.vala:28
-msgid "Country"
-msgstr "País"
-
-#: src/contacts-contact-editor.vala:313
+#: src/contacts-contact-editor.vala:283
 msgid "Add email"
 msgstr "Afig un correu electrònic"
 
-#: src/contacts-contact-editor.vala:315
-msgid "Add number"
-msgstr "Afig un número"
+#: src/contacts-contact-editor.vala:309
+msgid "Add phone number"
+msgstr "Afig un número de telèfon"
 
-#: src/contacts-contact-editor.vala:319 src/contacts-contact-editor.vala:350
-#: src/contacts-contact-editor.vala:385 src/contacts-contact-editor.vala:441
+#: src/contacts-contact-editor.vala:336
+msgid "Website"
+msgstr "Pàgina web"
+
+#: src/contacts-contact-editor.vala:347
+#: src/core/contacts-full-name-chunk.vala:38
+msgid "Full name"
+msgstr "Nom complet"
+
+#: src/contacts-contact-editor.vala:358
+#: src/core/contacts-nickname-chunk.vala:36
+msgid "Nickname"
+msgstr "Àlies"
+
+#: src/contacts-contact-editor.vala:409
+#: src/core/contacts-birthday-chunk.vala:40
+msgid "Birthday"
+msgstr "Aniversari"
+
 #: src/contacts-contact-editor.vala:491
-msgid "Delete field"
-msgstr "Suprimeix el camp"
+msgid "Organization"
+msgstr "Organització"
 
-#: src/contacts-contact-editor.vala:655 src/contacts-contact-editor.vala:662
-#: src/contacts-contact-sheet.vala:216
-msgid "Note"
-msgstr "Nota"
+#: src/contacts-contact-editor.vala:497
+msgid "Role"
+msgstr "Càrrec"
 
-#: src/contacts-contact-editor.vala:1016
-msgid "Add name"
-msgstr "Afig un nom"
+#: src/contacts-contact-editor.vala:620
+msgid "Label"
+msgstr "Etiqueta"
 
-#: src/contacts-contact-frame.vala:40
-msgid "Change avatar"
-msgstr "Canvia l'avatar"
+#: src/contacts-contact-editor.vala:724
+msgid "Street"
+msgstr "Carrer"
 
-#: src/contacts-contact-pane.vala:131
+#: src/contacts-contact-editor.vala:724
+msgid "Extension"
+msgstr "Extensió"
+
+#: src/contacts-contact-editor.vala:724
+msgid "City"
+msgstr "Ciutat"
+
+#: src/contacts-contact-editor.vala:724
+msgid "State/Province"
+msgstr "Estat/província"
+
+#: src/contacts-contact-editor.vala:724
+msgid "Zip/Postal Code"
+msgstr "Codi postal"
+
+#: src/contacts-contact-editor.vala:724
+msgid "PO box"
+msgstr "Apartat de correus"
+
+#: src/contacts-contact-editor.vala:724
+msgid "Country"
+msgstr "País"
+
+#: src/contacts-contact-list.vala:136
+msgid "Favorites"
+msgstr "Preferits"
+
+#: src/contacts-contact-list.vala:138
+msgid "All Contacts"
+msgstr "Tots els contactes"
+
+#: src/contacts-contact-sheet.vala:203
 #, c-format
-msgid "Does %s from %s belong here?"
-msgstr "Pertany %s de %s ací?"
+msgid "Send an email to %s"
+msgstr "Envia un correu electrònic a %s"
 
-#: src/contacts-contact-pane.vala:133
+#: src/contacts-contact-sheet.vala:284
+msgid "Visit website"
+msgstr "Visita el web"
+
+#: src/contacts-contact-sheet.vala:321
+msgid "Their birthday is today! 🎉"
+msgstr "Hui és el seu aniversari! 🎉"
+
+#: src/contacts-contact-sheet.vala:368
+msgid "Show on the map"
+msgstr "Mostra-ho al mapa"
+
+#: src/contacts-delete-operation.vala:25
 #, c-format
-msgid "Do these details belong to %s?"
-msgstr "Pertanyen estes dades a %s?"
+msgid "Deleting %d contact"
+msgid_plural "Deleting %d contacts"
+msgstr[0] "S'està suprimint %d contacte"
+msgstr[1] "S'estan suprimint %d contactes"
 
-#: src/contacts-contact-pane.vala:145
-msgid "Yes"
-msgstr "Sí"
+#. Special-case the local address book
+#: src/contacts-esd-setup.vala:140 src/contacts-utils.vala:108
+msgid "Local Address Book"
+msgstr "Llibreta d'adreces local"
 
-#: src/contacts-contact-pane.vala:146
-msgid "No"
-msgstr "No"
-
-#: src/contacts-contact-pane.vala:403
-msgid "You need to enter some data"
-msgstr "Heu d'introduir algunes dades"
-
-#: src/contacts-contact-pane.vala:408
-msgid "No primary addressbook configured"
-msgstr "No s'ha configurat la llibreta d'adreces principal"
-
-#: src/contacts-contact-pane.vala:418
-#, c-format
-msgid "Unable to create new contacts: %s"
-msgstr "No es poden crear contactes nous: %s"
-
-#: src/contacts-contact-pane.vala:427
-msgid "Unable to find newly created contact"
-msgstr "No s'ha pogut trobar el contacte que s'acaba de crear"
-
-#: src/contacts-contact.vala:467
-msgid "Google Talk"
-msgstr "Google Talk"
-
-#: src/contacts-contact.vala:468
-msgid "Ovi Chat"
-msgstr "Ovi Chat"
-
-#: src/contacts-contact.vala:469
-msgid "Facebook"
-msgstr "Facebook"
-
-#: src/contacts-contact.vala:470
-msgid "Livejournal"
-msgstr "Livejournal"
-
-#: src/contacts-contact.vala:471
-msgid "AOL Instant Messenger"
-msgstr "AOL Instant Messenger"
-
-#: src/contacts-contact.vala:472
-msgid "Gadu-Gadu"
-msgstr "Gadu-Gadu"
-
-#: src/contacts-contact.vala:473
-msgid "Novell Groupwise"
-msgstr "Novell Groupwise"
-
-#: src/contacts-contact.vala:474
-msgid "ICQ"
-msgstr "ICQ"
-
-#: src/contacts-contact.vala:475
-msgid "IRC"
-msgstr "IRC"
-
-#: src/contacts-contact.vala:476
-msgid "Jabber"
-msgstr "Jabber"
-
-#: src/contacts-contact.vala:477
-msgid "Local network"
-msgstr "Xarxa local"
-
-#: src/contacts-contact.vala:478
-msgid "Windows Live Messenger"
-msgstr "Windows Live Messenger"
-
-#: src/contacts-contact.vala:479
-msgid "MySpace"
-msgstr "MySpace"
-
-#: src/contacts-contact.vala:480
-msgid "MXit"
-msgstr "MXit"
-
-#: src/contacts-contact.vala:481
-msgid "Napster"
-msgstr "Napster"
-
-#: src/contacts-contact.vala:482
-msgid "Tencent QQ"
-msgstr "Tencent QQ"
-
-#: src/contacts-contact.vala:483
-msgid "IBM Lotus Sametime"
-msgstr "IBM Lotus Sametime"
-
-#: src/contacts-contact.vala:484
-msgid "SILC"
-msgstr "SILC"
-
-#: src/contacts-contact.vala:485
-msgid "sip"
-msgstr "sip"
-
-#: src/contacts-contact.vala:486
-msgid "Skype"
-msgstr "Skype"
-
-#: src/contacts-contact.vala:487
-msgid "Telephony"
-msgstr "Telefonia"
-
-#: src/contacts-contact.vala:488
-msgid "Trepia"
-msgstr "Trepia"
-
-#: src/contacts-contact.vala:489 src/contacts-contact.vala:490
-msgid "Yahoo! Messenger"
-msgstr "Yahoo! Messenger"
-
-#: src/contacts-contact.vala:491
-msgid "Zephyr"
-msgstr "Zephyr"
-
-#: src/contacts-contact.vala:707
-msgid "Unexpected internal error: created contact was not found"
-msgstr ""
-"S'ha produït un error intern inesperat: no s'ha trobat el contacte que "
-"s'acaba de crear"
-
-#: src/contacts-contact.vala:891
-msgid "Google Circles"
-msgstr "Cercles del Google"
-
-#: src/contacts-contact.vala:893 src/contacts-esd-setup.c:244
-#: src/contacts-esd-setup.c:272
+#: src/contacts-esd-setup.vala:143 src/contacts-esd-setup.vala:158
+#: src/contacts-utils.vala:138
 msgid "Google"
 msgstr "Google"
 
-#: src/contacts-esd-setup.c:269
+#: src/contacts-esd-setup.vala:155
 msgid "Local Contact"
 msgstr "Contacte local"
 
-#: src/contacts-linked-accounts-dialog.vala:39
+#: src/contacts-im-service.vala:19
+msgid "AOL Instant Messenger"
+msgstr "AOL Instant Messenger"
+
+#: src/contacts-im-service.vala:20
+msgid "Facebook"
+msgstr "Facebook"
+
+#: src/contacts-im-service.vala:21
+msgid "Gadu-Gadu"
+msgstr "Gadu-Gadu"
+
+#: src/contacts-im-service.vala:22
+msgid "Google Talk"
+msgstr "Google Talk"
+
+#: src/contacts-im-service.vala:23
+msgid "Novell Groupwise"
+msgstr "Novell Groupwise"
+
+#: src/contacts-im-service.vala:24
+msgid "ICQ"
+msgstr "ICQ"
+
+#: src/contacts-im-service.vala:25
+msgid "IRC"
+msgstr "IRC"
+
+#: src/contacts-im-service.vala:26
+msgid "Jabber"
+msgstr "Jabber"
+
+#: src/contacts-im-service.vala:27
+msgid "Livejournal"
+msgstr "Livejournal"
+
+#: src/contacts-im-service.vala:28
+msgid "Local network"
+msgstr "Xarxa local"
+
+#: src/contacts-im-service.vala:29
+msgid "Windows Live Messenger"
+msgstr "Windows Live Messenger"
+
+#: src/contacts-im-service.vala:30
+msgid "MySpace"
+msgstr "MySpace"
+
+#: src/contacts-im-service.vala:31
+msgid "MXit"
+msgstr "MXit"
+
+#: src/contacts-im-service.vala:32
+msgid "Napster"
+msgstr "Napster"
+
+#: src/contacts-im-service.vala:33
+msgid "Ovi Chat"
+msgstr "Ovi Chat"
+
+#: src/contacts-im-service.vala:34
+msgid "Tencent QQ"
+msgstr "Tencent QQ"
+
+#: src/contacts-im-service.vala:35
+msgid "IBM Lotus Sametime"
+msgstr "IBM Lotus Sametime"
+
+#: src/contacts-im-service.vala:36
+msgid "SILC"
+msgstr "SILC"
+
+#: src/contacts-im-service.vala:37
+msgid "sip"
+msgstr "sip"
+
+#: src/contacts-im-service.vala:38
+msgid "Skype"
+msgstr "Skype"
+
+#: src/contacts-im-service.vala:39
+msgid "Telephony"
+msgstr "Telefonia"
+
+#: src/contacts-im-service.vala:40
+msgid "Trepia"
+msgstr "Trepia"
+
+#: src/contacts-im-service.vala:41 src/contacts-im-service.vala:42
+msgid "Yahoo! Messenger"
+msgstr "Yahoo! Messenger"
+
+#: src/contacts-im-service.vala:43
+msgid "Zephyr"
+msgstr "Zephyr"
+
+#: src/contacts-import-dialog.vala:59
+msgid "An error occurred reading the selected file"
+msgstr "S'ha produït un error en llegir el fitxer seleccionat"
+
+#: src/contacts-import-dialog.vala:83
 #, c-format
-msgid "%s"
-msgstr "%s"
+msgid "An error occurred reading the file '%s'"
+msgstr "S'ha produït un error en llegir el fitxer «%s»"
 
-#: src/contacts-linked-accounts-dialog.vala:62
-msgid "You can link contacts by selecting them from the contacts list"
-msgstr "Podeu enllaçar contactes si els seleccioneu a la llista de contactes"
+#: src/contacts-import-dialog.vala:90
+msgid "The imported file does not seem to contain any contacts"
+msgstr "El fitxer importat no sembla que continga cap contacte"
 
-#: src/contacts-linked-accounts-dialog.vala:106
-msgid "Unlink"
-msgstr "Desenllaça"
+#: src/contacts-import-dialog.vala:95
+#, c-format
+msgid "Found %u contact"
+msgid_plural "Found %u contacts"
+msgstr[0] "S'ha trobat %u contacte"
+msgstr[1] "S'han trobat %u contactes"
 
-#. Refers to the type of the detail, could be Home, Work or Other for email, and the same
-#. * for phone numbers, addresses, etc.
-#: src/contacts-types.vala:114 src/contacts-types.vala:126
-#: src/contacts-types.vala:227 src/contacts-types.vala:341
-msgid "Other"
-msgstr "Altres"
+#: src/contacts-import-dialog.vala:127
+msgid "Processing contacts..."
+msgstr "S'estan processant els contactes..."
 
-#. List most specific first, always in upper case
-#: src/contacts-types.vala:282 src/contacts-types.vala:306
-#: src/contacts-types.vala:337
-msgid "Home"
-msgstr "Particular"
+#: src/contacts-import-dialog.vala:132
+#, c-format
+msgid "By continuing, you will import %u contact"
+msgid_plural "By continuing, you will import %u contacts"
+msgstr[0] "Si continueu, importareu %u contacte"
+msgstr[1] "Si continueu, importareu %u contactes"
 
-#: src/contacts-types.vala:283 src/contacts-types.vala:307
-#: src/contacts-types.vala:332
-msgid "Work"
-msgstr "Faena"
+#: src/contacts-link-operation.vala:27
+#, c-format
+msgid "Linked %d contact"
+msgid_plural "Linked %d contacts"
+msgstr[0] "S'ha enllaçat %d contacte"
+msgstr[1] "S'han enllaçat %d contactes"
 
-#. List most specific first, always in upper case
-#: src/contacts-types.vala:305
-msgid "Personal"
-msgstr "Personal"
+#: src/contacts-link-suggestion-grid.vala:38
+#, c-format
+msgid "Is this the same person as %s from %s?"
+msgstr "És aquesta la mateixa persona que %s de %s?"
 
-#. List most specific first, always in upper case
-#: src/contacts-types.vala:331
-msgid "Assistant"
-msgstr "Assistent"
+#: src/contacts-link-suggestion-grid.vala:41
+#, c-format
+msgid "Is this the same person as %s?"
+msgstr "És aquesta la mateixa persona que %s?"
 
-#: src/contacts-types.vala:333
-msgid "Work Fax"
-msgstr "Fax de la faena"
+#: src/contacts-main-window.vala:185
+#, c-format
+msgid "%llu Selected"
+msgid_plural "%llu Selected"
+msgstr[0] "%llu seleccionat"
+msgstr[1] "%llu seleccionats"
 
-#: src/contacts-types.vala:334
-msgid "Callback"
-msgstr "Retorn de trucada"
+#: src/contacts-main-window.vala:215
+msgid "_Add"
+msgstr "_Afig"
 
-#: src/contacts-types.vala:335
-msgid "Car"
-msgstr "Cotxe"
+#: src/contacts-main-window.vala:242
+#, c-format
+msgid "Editing %s"
+msgstr "Edició de %s"
 
-#: src/contacts-types.vala:336
-msgid "Company"
-msgstr "Empresa"
-
-#: src/contacts-types.vala:338
-msgid "Home Fax"
-msgstr "Fax particular"
-
-#: src/contacts-types.vala:339
-msgid "ISDN"
-msgstr "XDSI"
-
-#: src/contacts-types.vala:340
-msgid "Mobile"
-msgstr "Mòbil"
-
-#: src/contacts-types.vala:342
-msgid "Fax"
-msgstr "Fax"
-
-#: src/contacts-types.vala:343
-msgid "Pager"
-msgstr "Cercapersones"
-
-#: src/contacts-types.vala:344
-msgid "Radio"
-msgstr "Ràdio"
-
-#: src/contacts-types.vala:345
-msgid "Telex"
-msgstr "Tèlex"
-
-#. To translators: TTY is Teletypewriter
-#: src/contacts-types.vala:347
-msgid "TTY"
-msgstr "Teletip"
-
-#: src/contacts-view.vala:192
-msgid "No results matched search"
-msgstr "No s'han trobat resultats coincidents"
-
-#: src/contacts-view.vala:296
-msgid "Suggestions"
-msgstr "Suggeriments"
-
-#: src/contacts-view.vala:321
-msgid "Other Contacts"
-msgstr "Altres contactes"
-
-#: src/contacts-window.vala:220
+#: src/contacts-main-window.vala:282
 #, c-format
 msgid "%d Selected"
 msgid_plural "%d Selected"
 msgstr[0] "%d seleccionat"
 msgstr[1] "%d seleccionats"
 
-#: src/contacts-window.vala:270
-#, c-format
-msgid "Editing %s"
-msgstr "S'està editant %s"
-
-#: src/contacts-window.vala:340
-msgid "Add"
-msgstr "Afig"
-
-#: src/contacts-window.vala:424
-#, c-format
-msgid "%d contacts linked"
-msgid_plural "%d contacts linked"
-msgstr[0] "%d contacte enllaçat"
-msgstr[1] "%d contactes enllaçats"
-
-#: src/contacts-window.vala:428 src/contacts-window.vala:450
-#: src/contacts-window.vala:480 src/contacts-window.vala:511
+#: src/contacts-main-window.vala:302 src/contacts-main-window.vala:532
+#: src/contacts-main-window.vala:577
 msgid "_Undo"
 msgstr "_Desfés"
 
-#: src/contacts-window.vala:446
-#, c-format
-msgid "%d contact deleted"
-msgid_plural "%d contacts deleted"
-msgstr[0] "%d contacte suprimit"
-msgstr[1] "%d contactes suprimits"
+#: src/contacts-main-window.vala:402
+msgid "New Contact"
+msgstr "Contacte nou"
 
-#: src/contacts-window.vala:479
-#, c-format
-msgid "Contact deleted: “%s”"
-msgstr "S'ha suprimit el contacte: «%s»"
+#: src/contacts-main-window.vala:459
+msgid "Discard changes?"
+msgstr "Voleu descartar els canvis?"
 
-#: src/contacts-window.vala:507
-#, c-format
-msgid "%s linked to %s"
-msgstr "%s està enllaçat amb %s"
+#: src/contacts-main-window.vala:460
+msgid "Changes which are not saved will be permanently lost."
+msgstr "Els canvis que no es guarden es perdran permanentment."
 
-# Caldrà vore el context per veure si aquesta traducció és correcta
-#: src/contacts-window.vala:509
-#, c-format
-msgid "%s linked to the contact"
-msgstr "S'ha enllaçat %s al contacte"
+#: src/contacts-main-window.vala:462
+msgid "_Discard"
+msgstr "_Descarta"
 
-#: src/org.gnome.Contacts.gschema.xml:5
+#. Open up a file chooser
+#: src/contacts-main-window.vala:625
+msgid "Export to file"
+msgstr "Exporta a un fitxer"
+
+#: src/contacts-main-window.vala:634
+msgid "contacts.vcf"
+msgstr "contacts.vcf"
+
+#: src/contacts-preferences-window.vala:17
+msgid "Primary Address Book"
+msgstr "Llibreta d'adreces primària"
+
+#: src/contacts-preferences-window.vala:18
+msgid ""
+"New contacts will be added to the selected address book. You are able to "
+"view and edit contacts from other address books."
+msgstr ""
+"Els contactes nous s'afegiran a la llibreta d'adreces seleccionada. Podeu "
+"veure i editar els contactes d'altres llibretes d'adreces."
+
+#: src/contacts-preferences-window.vala:27
+msgid "_Online Accounts"
+msgstr "_Comptes en línia"
+
+#: src/contacts-preferences-window.vala:32
+msgid "Open the Online Accounts panel in Settings"
+msgstr "Obri el quadre Comptes en línia als Paràmetres del GNOME"
+
+#: src/contacts-qr-code-dialog.vala:20
+#, c-format
+msgid "Scan the QR code to save the contact <b>%s</b>."
+msgstr "Escanegeu el codi QR per a guardar el contacte <b>%s</b>."
+
+#: src/contacts-unlink-operation.vala:26
+msgid "Unlinking contacts"
+msgstr "S'estan desenllaçant els contactes"
+
+#: src/core/contacts-addresses-chunk.vala:17
+msgid "Postal addresses"
+msgstr "Adreces postals"
+
+#: src/core/contacts-alias-chunk.vala:33
+msgid "Alias"
+msgstr "Àlies"
+
+#: src/core/contacts-avatar-chunk.vala:27
+msgid "Avatar"
+msgstr "Avatar"
+
+#: src/core/contacts-contact.vala:27
+msgid "Unnamed Person"
+msgstr "Persona sense nom"
+
+#: src/core/contacts-email-addresses-chunk.vala:13
+msgid "Email addresses"
+msgstr "Adreces electròniques"
+
+#: src/core/contacts-im-addresses-chunk.vala:18
+msgid "Instant Messaging addresses"
+msgstr "Adreces de missatgeria instantània"
+
+#: src/core/contacts-notes-chunk.vala:17
+msgid "Notes"
+msgstr "Notes"
+
+#: src/core/contacts-phones-chunk.vala:17
+msgid "Phone numbers"
+msgstr "Números de telèfon"
+
+#. TRANSLATORS: This is the role of a contact in an organisation (e.g. CEO)
+#: src/core/contacts-roles-chunk.vala:19
+msgid "Roles"
+msgstr "Càrrecs"
+
+#. TRANSLATORS: "$ROLE at $ORGANISATION", e.g. "CEO at Linux Inc."
+#: src/core/contacts-roles-chunk.vala:119
+#, c-format
+msgid "%s at %s"
+msgstr "%s a %s"
+
+#. TRANSLATORS: This is a field which contains a name decomposed in several
+#. parts, rather than a single freeform string for the full name
+#: src/core/contacts-structured-name-chunk.vala:41
+msgid "Structured name"
+msgstr "Nom estructurat"
+
+#: src/core/contacts-type-descriptor.vala:71
+#: src/core/contacts-type-set.vala:221
+msgid "Other"
+msgstr "Altres"
+
+#. List most specific first, always in upper case
+#: src/core/contacts-type-set.vala:169 src/core/contacts-type-set.vala:190
+#: src/core/contacts-type-set.vala:216 src/core/contacts-type-set.vala:218
+msgid "Home"
+msgstr "Particular"
+
+#: src/core/contacts-type-set.vala:170 src/core/contacts-type-set.vala:191
+#: src/core/contacts-type-set.vala:210 src/core/contacts-type-set.vala:212
+msgid "Work"
+msgstr "Faena"
+
+#. List most specific first, always in upper case
+#: src/core/contacts-type-set.vala:189
+msgid "Personal"
+msgstr "Personal"
+
+#. List most specific first, always in upper case
+#: src/core/contacts-type-set.vala:209
+msgid "Assistant"
+msgstr "Assistent"
+
+#: src/core/contacts-type-set.vala:211
+msgid "Work Fax"
+msgstr "Fax de la faena"
+
+#: src/core/contacts-type-set.vala:213
+msgid "Callback"
+msgstr "Retorn de trucada"
+
+#: src/core/contacts-type-set.vala:214
+msgid "Car"
+msgstr "Cotxe"
+
+#: src/core/contacts-type-set.vala:215
+msgid "Company"
+msgstr "Empresa"
+
+#: src/core/contacts-type-set.vala:217
+msgid "Home Fax"
+msgstr "Fax particular"
+
+#: src/core/contacts-type-set.vala:219
+msgid "ISDN"
+msgstr "XDSI"
+
+#: src/core/contacts-type-set.vala:220
+msgid "Mobile"
+msgstr "Mòbil"
+
+#: src/core/contacts-type-set.vala:222
+msgid "Fax"
+msgstr "Fax"
+
+#: src/core/contacts-type-set.vala:223
+msgid "Pager"
+msgstr "Cercapersones"
+
+#: src/core/contacts-type-set.vala:224
+msgid "Radio"
+msgstr "Ràdio"
+
+#: src/core/contacts-type-set.vala:225
+msgid "Telex"
+msgstr "Télex"
+
+#. To translators: TTY is Teletypewriter
+#: src/core/contacts-type-set.vala:227
+msgid "TTY"
+msgstr "Teletip"
+
+#: src/core/contacts-urls-chunk.vala:17
+msgid "URLs"
+msgstr "URLs"
+
+#: src/io/contacts-io-parse-operation.vala:29
+#, c-format
+msgid "Importing contacts from '%s'"
+msgstr "S'estan important els contactes de «%s»"
+
+#: src/org.gnome.Contacts.gschema.xml:6
 msgid "First-time setup done."
 msgstr "S'ha finalitzat la configuració inicial."
 
-#: src/org.gnome.Contacts.gschema.xml:6
-msgid "Set to true when the user ran the first-time setup wizard."
+#: src/org.gnome.Contacts.gschema.xml:7
+msgid "Set to true after the user has run the first-time setup wizard."
 msgstr ""
-"Establit a «True» (cert) quan l'usuari va executar l'auxiliar de "
+"Establit a «True» (cert) després que l'usuari va executar l'auxiliar de "
 "configuració inicial."
 
-#~ msgid "View subset"
-#~ msgstr "Visualitza el subconjunt"
+#: src/org.gnome.Contacts.gschema.xml:11
+msgid "Sort contacts on surname."
+msgstr "Ordena els contactes per cognom."
 
-#~ msgid "View contacts subset"
-#~ msgstr "Visualitza el subconjunt de contactes"
+#: src/org.gnome.Contacts.gschema.xml:12
+msgid ""
+"If this is set to true, the list of contacts will be sorted on their "
+"surnames. Otherwise, it will be sorted on the first names of the contacts."
+msgstr ""
+"Si és cert, la llista de contactes s'ordenarà per cognom. En cas contrari, "
+"s'ordenarà pels noms dels contactes."
 
-#~ msgid "January"
-#~ msgstr "Gener"
+#: src/org.gnome.Contacts.gschema.xml:19
+msgid "The default height of the contacts window."
+msgstr "L'alçària per defecte de la finestra de contactes."
 
-#~ msgid "February"
-#~ msgstr "Febrer"
+#: src/org.gnome.Contacts.gschema.xml:20
+msgid ""
+"If the window size has not been changed by the user yet this will be used as "
+"the initial value for the height of the window."
+msgstr ""
+"Si l'usuari no ha canviat la mida de la finestra encara s'utilitzarà aquest "
+"valor inicial per a l'alçària de la finestra."
 
-#~ msgid "March"
-#~ msgstr "Març"
+#: src/org.gnome.Contacts.gschema.xml:26
+msgid "The default width of the contacts window."
+msgstr "L'amplària per defecte de la finestra de contactes."
 
-#~ msgid "April"
-#~ msgstr "Abril"
+#: src/org.gnome.Contacts.gschema.xml:27
+msgid ""
+"If the window size has not been changed by the user yet this will be used as "
+"the initial value for the width of the window."
+msgstr ""
+"Si l'usuari no ha canviat la mida de la finestra encara s'utilitzarà aquest "
+"valor inicial per a l'amplària de la finestra."
 
-#~ msgid "May"
-#~ msgstr "Maig"
+#: src/org.gnome.Contacts.gschema.xml:32
+msgid "Is the window maximized?"
+msgstr "Està la finestra maximitzada?"
 
-#~ msgid "June"
-#~ msgstr "Juny"
+#: src/org.gnome.Contacts.gschema.xml:33 src/org.gnome.Contacts.gschema.xml:38
+msgid "Stores if the window is currently maximized."
+msgstr "Emmagatzema si la finestra està actualment maximitzada."
 
-#~ msgid "July"
-#~ msgstr "Juliol"
-
-#~ msgid "August"
-#~ msgstr "Agost"
-
-#~ msgid "September"
-#~ msgstr "Setembre"
-
-#~ msgid "October"
-#~ msgstr "Octubre"
-
-#~ msgid "November"
-#~ msgstr "Novembre"
-
-#~ msgid "December"
-#~ msgstr "Desembre"
-
-#~ msgid "_Change Address Book..."
-#~ msgstr "_Canvia la llibreta d'adreces..."
-
-#~ msgid "Personal email"
-#~ msgstr "Correu electrònic personal"
-
-#~ msgid "Delete"
-#~ msgstr "Suprimeix"
+#: src/org.gnome.Contacts.gschema.xml:37
+msgid "Is the window fullscreen"
+msgstr "És la finestra a pantalla completa"
